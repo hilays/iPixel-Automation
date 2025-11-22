@@ -1,0 +1,14 @@
+# Python bytecode and environment
+__pycache__/
+*.pyc
+venv/
+env/
+
+# IDE files
+.idea/
+.vscode/
+Thumbs.db
+
+# Output directories (generated during runtime - DO NOT UPLOAD)
+output_text/
+debug_output/
